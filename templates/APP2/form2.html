@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Login Form 2</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Login</button>
+</form>
+
+{% if msg %}
+    <p style="color:green;">{{ msg }}</p>
+{% endif %}
+{% endblock %}
